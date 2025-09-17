@@ -1,0 +1,9 @@
+{
+    "aws_access_key": "XXXXXXXXXXXX",
+    "aws_secret_key": "XXXXXXXXXXXX",
+    "region": "us-east-1",
+    "source_ami": "ami-080e1f13689e07408",
+    "instance_type": "t2.micro",
+    "vpc_id": "vpc-0a7df6190038d0605",
+    "subnet_id": "subnet-0a5e0b46646281d50"
+}
